@@ -73,3 +73,6 @@ pros
 cons
 * De app is niet gebruiksvriendelijk
 * Iedereen kan je berichten sturen
+
+
+https://www.digitaltrends.com/mobile/best-dating-apps/
