@@ -1,1 +1,0 @@
-You can find all the assignments of Project Tech here.
