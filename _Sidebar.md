@@ -5,6 +5,7 @@
 
 # Frontend Development
 * [Progressive Enhancement](https://github.com/wailingnaomi/dating-app-feature/wiki/Progressive-Enhancement)
+* [Eloquent JavaScript summaries](https://github.com/wailingnaomi/dating-app-feature/wiki/Eloquent-JavaScript-summaries)
 
 # Backend Development
 
