@@ -11,7 +11,7 @@ Een paar job stories die ik heb geschreven:
 Ik heb gekozen voor de laatste job story omdat ik hier in frontend als backend elementen kan vinden en mijzelf kan uitdagen.
 
 ## Wireframe
+![Wireframe twohearts](https://user-images.githubusercontent.com/55541888/83775450-3ba9c900-a687-11ea-87a3-1bfdad660690.JPG)
 
-
-## Static HTML
-Zie setup folder
+## Application
+Zie map twohearts
