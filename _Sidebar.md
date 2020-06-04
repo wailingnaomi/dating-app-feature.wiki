@@ -1,5 +1,5 @@
 # Project Tech
-* [Research Benchmark](https://github.com/wailingnaomi/dating-app-feature/wiki/Reasearch-benchmark)
+* [Research](https://github.com/wailingnaomi/dating-app-feature/wiki/Research)
 * [Style Guide](https://github.com/wailingnaomi/dating-app-feature/wiki/Style-Guide)
 * [Write, sketch, design](https://github.com/wailingnaomi/dating-app-feature/wiki/Write,-sketch,-design)
 
