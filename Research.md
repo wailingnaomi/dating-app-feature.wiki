@@ -1,4 +1,4 @@
-Ik heb onderzoek gedaan naar de dating apps Tinder, Facebook, Grindr en OkCupid.
+Ik heb door middel van _benchmark_ onderzoek gedaan naar de dating apps Tinder, Facebook, Grindr en OkCupid.
 
 ## Tinder
 Tinder is een dating app waar je een mogelijke _long distance relationship_ kan vinden, maar natuurlijk ook gewoon een leuke date. 
@@ -74,5 +74,5 @@ cons
 * De app is niet gebruiksvriendelijk
 * Iedereen kan je berichten sturen
 
-
-https://www.digitaltrends.com/mobile/best-dating-apps/
+### Bron
+* Jansen, M. (2020, 14 april). The best dating apps for 2020. Geraadpleegd op 13 mei 2020, van https://www.digitaltrends.com/mobile/best-dating-apps/
