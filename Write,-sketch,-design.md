@@ -13,5 +13,13 @@ Ik heb gekozen voor de laatste job story omdat ik hier in frontend als backend e
 ## Wireframe
 ![Wireframe twohearts](https://user-images.githubusercontent.com/55541888/83775450-3ba9c900-a687-11ea-87a3-1bfdad660690.JPG)
 
+## User Requirement List
+* De gebruiker moet kunnen inloggen
+* De gebruiker moet kunnen zoeken op interesses
+* De gebruiker wil iemand disliken
+* De gebruiker wil iemand liken
+* De gebruiker wil zijn/haar profiel bewerken
+
+
 ## Application
-Zie map twohearts
+Link naar mijn applicatie: https://github.com/wailingnaomi/dating-app-feature/tree/master/twohearts
