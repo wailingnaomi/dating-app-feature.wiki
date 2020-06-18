@@ -8,6 +8,7 @@ Welcome to the dating-app-feature wiki!
 
 # Frontend Development
 * [Progressive Enhancement](https://github.com/wailingnaomi/dating-app-feature/wiki/Progressive-Enhancement)
+* [Scope](https://github.com/wailingnaomi/dating-app-feature/wiki/Scope)
 * [Eloquent JavaScript summaries](https://github.com/wailingnaomi/dating-app-feature/wiki/Eloquent-JavaScript-summaries)
 
 # Backend Development
