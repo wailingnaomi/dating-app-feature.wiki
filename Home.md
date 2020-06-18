@@ -16,7 +16,10 @@ Welcome to the dating-app-feature wiki!
 ✨ [Progressive Enhancement](https://github.com/wailingnaomi/dating-app-feature/wiki/Progressive-Enhancement)
 <br>
 <br>
-🔬[Scope](https://github.com/wailingnaomi/dating-app-feature/wiki/Scope)
+🔬 [Scope](https://github.com/wailingnaomi/dating-app-feature/wiki/Scope)
+<br>
+<br>
+👉 [Context] (https://github.com/wailingnaomi/dating-app-feature/wiki/Context)
 <br>
 <br>
 📝 [Eloquent JavaScript summaries](https://github.com/wailingnaomi/dating-app-feature/wiki/Eloquent-JavaScript-summaries)
