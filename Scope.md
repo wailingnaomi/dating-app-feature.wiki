@@ -1,4 +1,4 @@
-## Var vs. Let vs. Const
+## `var` vs. `let` vs. `const`
 
 The three different keywords to declare a variable are based on scope, hoisting and reassignment (Rascia, 2018). It's the best to use `const` as much as possible and `let` in the case of loops and reassignment. `var` can be avoided. 
 
