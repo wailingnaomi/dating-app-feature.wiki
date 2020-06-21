@@ -25,6 +25,9 @@ Welcome to the dating-app-feature wiki!
 🐚 [Closure](https://github.com/wailingnaomi/dating-app-feature/wiki/Closure)
 <br>
 <br>
+🔝 [Hoisting](https://github.com/wailingnaomi/dating-app-feature/wiki/Hoisting)
+<br>
+<br>
 📝 [Eloquent JavaScript summaries](https://github.com/wailingnaomi/dating-app-feature/wiki/Eloquent-JavaScript-summaries)
 
 # Backend Development
