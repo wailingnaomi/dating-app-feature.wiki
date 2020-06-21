@@ -22,6 +22,7 @@ Welcome to the dating-app-feature wiki!
 👉 [Context](https://github.com/wailingnaomi/dating-app-feature/wiki/Context)
 <br>
 <br>
+🐚 [Closure](https://github.com/wailingnaomi/dating-app-feature/wiki/Closure)
 📝 [Eloquent JavaScript summaries](https://github.com/wailingnaomi/dating-app-feature/wiki/Eloquent-JavaScript-summaries)
 
 # Backend Development
