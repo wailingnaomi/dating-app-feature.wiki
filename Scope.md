@@ -33,5 +33,5 @@ If you use `var` instead of `let`  the variable ends up with the same value `mer
 
 ### Sources
 
-- MDN contributors. (2019, 8 April). Progressive Enhancement. Retrieved on 7 May 2020, [https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement](https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement)
-- Rascia, T. (2018, 20 February). Understanding Variables, Scope, and Hoisting in JavaScript. Retrieved on 18 June 2020, [https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript](https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript)
+- MDN contributors. (2019, April 8). Progressive Enhancement. Retrieved May 7, 2020, from [https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement](https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement)
+- Rascia, T. (2018, February 20). Understanding Variables, Scope, and Hoisting in JavaScript. Retrieved June 18, 2020, [https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript](https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript)
