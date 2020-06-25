@@ -24,5 +24,5 @@ console.log(sayHello())
 
 ### Sources
 
-- Closure in JavaScript. (2020, 19 June). Retrieved on 25 June 2020, [https://www.geeksforgeeks.org/closure-in-javascript/](https://www.geeksforgeeks.org/closure-in-javascript/)
-- WeeklyWebWisdom. (z.d.). Closures in Javascript for beginners. Retrieved on 18 June 2020, [https://www.codingame.com/playgrounds/6516/closures-in-javascript-for-beginners](https://www.codingame.com/playgrounds/6516/closures-in-javascript-for-beginners)
+- geeksforgeeks. (2020, June 19). Closure in JavaScript. Retrieved June 25, 2020, from [https://www.geeksforgeeks.org/closure-in-javascript/](https://www.geeksforgeeks.org/closure-in-javascript/)
+- WeeklyWebWisdom. (n.d.). Closures in Javascript for beginners. Retrieved on 18 June 2020, [https://www.codingame.com/playgrounds/6516/closures-in-javascript-for-beginners](https://www.codingame.com/playgrounds/6516/closures-in-javascript-for-beginners)
