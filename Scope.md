@@ -31,7 +31,7 @@ If a variable or other expression is not *in the current scope*, then it is unav
 
 If you use `var` instead of `let`  the variable ends up with the same value `mermaid`, that is because `var` does not recognize `if` to be a part of a different, new scope. So it is recommended to use a block-scope (`const` or `let`), to prevent override variable values (Rascia, 2018). 
 
-### Bronnen
+### Sources
 
-- MDN contributors. (2019, 8 april). Progressive Enhancement. Geraadpleegd op 7 mei 2020, van [https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement](https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement)
-- Rascia, T. (2018, 20 februari). Understanding Variables, Scope, and Hoisting in JavaScript. Geraadpleegd op 18 juni 2020, van [https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript](https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript)
+- MDN contributors. (2019, 8 April). Progressive Enhancement. Retrieved on 7 May 2020, [https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement](https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement)
+- Rascia, T. (2018, 20 February). Understanding Variables, Scope, and Hoisting in JavaScript. Retrieved on 18 June 2020, [https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript](https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript)
