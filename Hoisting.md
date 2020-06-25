@@ -1,27 +1,58 @@
 ## Hoisting
 
-By hoisting we mean that all declarations (var, let, const, function and class) are lifted to the top of their local scope and global scope. It is a process of the JavaScript compiler reading them first in order to create a space in memory for them (Sandhu, 2018). For example:
+Hoisting is a JavaScript mechanism where variables and function declarations are moved to the top of their scope before code execution. So it is important to always declare variables regardless of whether they are in a function or global scope. 
+
+## Hoisting variables
+
+All variable declarations are hoisted to the top of their scope. So variable declarations are processed before any code is executed. 
+
+ 
+
 ```jsx
-console.log("hello " + name)
+function hoist(){
+	a = 20; // undeclared variable
+	var b = 100; // declared variable
+}
 
-const name = "naomi"
+hoist()
 
-//reference error because name cannot be accessed before initialization
+console.log(a) // 20
+console.log(b) // ReferenceError: b is not defined because it is a declared variable
 ```
 
  
 
-`name` is not initialised first so it can not be accessed. It has to be initialised first so it can be accessed. 
+`a` can be accessed because it is undeclared. Assigning a value to an undeclared variable implicitly creates it as a global variable when the assignment is executed. `b` is not defined because it is declared and `a` not. Always declare variables regardless of whether they are in a function or global scope.
+
+## Hoisting functions
+
+JavaScript functions has two types:
+
+1. Function declarations
+2. Function expressions
+
+### Function declarations
 
 ```jsx
-const name = "naomi"
+hoisted();
 
-console.log("hello " + name)
-
-// hello naomi
+function hoisted() {
+	console.log("Hello Naomi")
+};
 ```
 
-### Bronnen
+### Function expressions
 
-- Rascia, T. (2018, 20 februari). Understanding Variables, Scope, and Hoisting in JavaScript. Geraadpleegd op 18 juni 2020, van [https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript](https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript)
-- Sandhu, S. (2018, 27 augustus). What is Hoisting in JavaScript? Geraadpleegd op 18 juni 2020, van [https://medium.com/javascript-in-plain-english/https-medium-com-javascript-in-plain-english-what-is-hoisting-in-javascript-a63c1b2267a1](https://medium.com/javascript-in-plain-english/https-medium-com-javascript-in-plain-english-what-is-hoisting-in-javascript-a63c1b2267a1)
+```jsx
+expression(); // TypeError: expression is not a function
+
+var expression = function() {
+	console.log("Hello Naomi");
+};
+```
+
+As you can see with the expression example, the variable declaration `expression` is hoisted but it's assignment to a function is not. The intepreter throws a TypeError since it sees `expression` as a variable and not a function.
+
+### Sources
+
+- M. Wakio. (2017, January 18). Retrieved June 25, 2020, from [https://scotch.io/tutorials/understanding-hoisting-in-javascript](https://scotch.io/tutorials/understanding-hoisting-in-javascript)
