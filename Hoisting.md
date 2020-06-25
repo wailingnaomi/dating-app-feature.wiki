@@ -55,4 +55,5 @@ As you can see with the expression example, the variable declaration `expression
 
 ### Sources
 
-- M. Wakio. (2017, January 18). Retrieved June 25, 2020, from [https://scotch.io/tutorials/understanding-hoisting-in-javascript](https://scotch.io/tutorials/understanding-hoisting-in-javascript)
+- Sandhu, S (2018, August 27). Retrieved June 18, 2020, from [https://medium.com/javascript-in-plain-english/https-medium-com-javascript-in-plain-english-what-is-hoisting-in-javascript-a63c1b2267a1](https://medium.com/javascript-in-plain-english/https-medium-com-javascript-in-plain-english-what-is-hoisting-in-javascript-a63c1b2267a1)
+- Wakio, M. (2017, January 18). Retrieved June 25, 2020, from [https://scotch.io/tutorials/understanding-hoisting-in-javascript](https://scotch.io/tutorials/understanding-hoisting-in-javascript)
