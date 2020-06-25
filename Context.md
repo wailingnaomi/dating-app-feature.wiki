@@ -66,8 +66,8 @@ strongCoffee.info() // this coffee is strong
 normalCoffee.info() // this coffee is not strong
 ```
 
-### Bronnen
+### Sources
 
-- Engel, D. (2019, 3 juni). Scope vs. Context in JavaScript. Geraadpleegd op 18 juni 2020, van [https://medium.com/better-programming/scope-vs-context-in-javascript-b31818f58558](https://medium.com/better-programming/scope-vs-context-in-javascript-b31818f58558)
-- Gisder-Dubé, L. (2018, 21 december). How to understand the keyword this and context in JavaScript. Geraadpleegd op 18 juni 2020, van [https://www.freecodecamp.org/news/how-to-understand-the-keyword-this-and-context-in-javascript-cd624c6b74b8/](https://www.freecodecamp.org/news/how-to-understand-the-keyword-this-and-context-in-javascript-cd624c6b74b8/)
-- KEVIN CHISHOLM – BLOG. (z.d.). What is the Difference Between Scope and Context in JavaScript? Geraadpleegd op 18 juni 2020, van [https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/](https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/)
+- Engel, D. (2019, June 3). Scope vs. Context in JavaScript. Retrieved June 18, 2020, from [https://medium.com/better-programming/scope-vs-context-in-javascript-b31818f58558](https://medium.com/better-programming/scope-vs-context-in-javascript-b31818f58558)
+- Gisder-Dubé, L. (2018, December 21). How to understand the keyword this and context in JavaScript. Retrieved June 18, 2020, from [https://www.freecodecamp.org/news/how-to-understand-the-keyword-this-and-context-in-javascript-cd624c6b74b8/](https://www.freecodecamp.org/news/how-to-understand-the-keyword-this-and-context-in-javascript-cd624c6b74b8/)
+- KEVIN CHISHOLM – BLOG. (n.d.). What is the Difference Between Scope and Context in JavaScript? Retrieved June 18 2020, from [https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/](https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/)
