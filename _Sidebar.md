@@ -1,3 +1,5 @@
+Welcome to the dating-app-feature wiki!
+
 # Project Tech
 📝 [Research](https://github.com/wailingnaomi/dating-app-feature/wiki/Research) 
 <br>
@@ -12,6 +14,9 @@
 
 # Frontend Development
 ✨ [Progressive Enhancement](https://github.com/wailingnaomi/dating-app-feature/wiki/Progressive-Enhancement)
+<br>
+<br>
+✨ [A2](https://github.com/wailingnaomi/frontend-A2/tree/master)
 <br>
 <br>
 🔬 [Scope](https://github.com/wailingnaomi/dating-app-feature/wiki/Scope)
